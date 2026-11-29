@@ -20,6 +20,7 @@ export type ReelProps = {
   bpm?: number;
   location?: string;
   accent?: string;
+  punch?: boolean; // Zoom-Puls im Takt (Standard: aus – gefaellt dem Betreuer nicht)
 };
 
 const OV = 12; // Ueberblend-Frames (0,4 s)
@@ -286,7 +287,7 @@ export const Reel: React.FC<ReelProps> = (p) => {
     <AbsoluteFill style={{ backgroundColor: "black" }}>
       {seqs.map(({ c, from, durF, enter }, i) => (
         <Sequence key={i} from={from} durationInFrames={durF}>
-          <ClipView clip={c} enter={enter} durF={durF} bpm={p.bpm} punch={p.template === "kinetic"} globalFrom={from} />
+          <ClipView clip={c} enter={enter} durF={durF} bpm={p.bpm} punch={p.punch === true} globalFrom={from} />
         </Sequence>
       ))}
       {/* leichter Verlauf oben/unten fuer Lesbarkeit */}

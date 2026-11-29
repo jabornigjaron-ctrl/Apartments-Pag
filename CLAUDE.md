@@ -30,7 +30,7 @@ Anfragen an graph.facebook.com an. Niemals einen Token ins Repo, in Logs oder in
    - **Bevorzugt Remotion** (professionelle Animationen): `cd remotion && npm ci` (einmal pro frischem Container),
      Props-JSON nach `posts/JJJJ-MM-TT.reel.json` schreiben, dann `node render.mjs ../posts/JJJJ-MM-TT.reel.json
      ../reels/JJJJ-MM-TT.mp4` (~3 Min.). Vorlagen (`vorlagen.jpg`): `kinetic` (aufploppende Wörter, *Wort* = gelb
-     hinterlegt, nummerierte Listenkarten `items`, Fortschrittsbalken, Zoom im Takt mit `bpm`), `pov` (weiße
+     hinterlegt, nummerierte Listenkarten `items`, Fortschrittsbalken; KEIN Zoom-Puls im Takt – „Herzpumpen“ gefällt dem Betreuer nicht, `punch` aus lassen), `pov` (weiße
      Sprechblasen, Tipp-Effekt), `elegant` (Serifenschrift mit Maskeneffekt). Übergang `cut|fade|slide|zoom|mix`.
      `location` = Ortsmarke, `end.cta` = Button. Felder siehe `remotion/src/Reel.tsx` (ReelProps), Beispiel
      `posts/2026-11-22.reel.json`. Vorschaubilder: `npx remotion still src/index.ts Reel out.png --props=… --frame=N

@@ -15,7 +15,7 @@ if (!propsFile || !out) {
 }
 const raw = JSON.parse(readFileSync(propsFile, "utf8"));
 // Fehlende optionale Felder explizit leeren, sonst ergaenzt Remotion sie aus den Beispiel-Props
-const inputProps = { hook: null, items: [], end: null, music: null, bpm: null, location: null, accent: null, ...raw };
+const inputProps = { hook: null, items: [], end: null, music: null, bpm: null, location: null, accent: null, punch: false, ...raw };
 
 // Vorinstalliertes Chromium der Cloud-Umgebung nutzen (kein Download noetig)
 const candidates = [
