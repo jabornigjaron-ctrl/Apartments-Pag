@@ -1,0 +1,25 @@
+{
+ "datum": "2026-11-30",
+ "typ": "reel",
+ "manuell": true,
+ "medien": [
+  "reels/2026-11-30.mp4"
+ ],
+ "design": {
+  "werkzeug": "remotion",
+  "template": "pov",
+  "transition": "slide",
+  "musik": "trend (Betreuer)",
+  "format": "Rate wo das ist"
+ },
+ "remotion_props": "posts/2026-11-30.reel.json",
+ "quellen": [
+  "videos/strand-024.mp4",
+  "videos/strand-019.mp4",
+  "videos/strand-022.mp4",
+  "videos/strand-035.mp4",
+  "videos/apartments-007.mp4"
+ ],
+ "caption": "Mond? Mars? Rate mal, wo das ist 👀\n\nKaum zu glauben, aber das ist die Insel Pag in Kroatien. Karge Mondlandschaft, leere Küstenstraßen und dann plötzlich türkises Meer. Mittendrin: Gajac und unsere Apartments.\n\nHättest du's gewusst? Schreib's in die Kommentare 👇\nAnfragen für Sommer 2027 per DM oder über den Link in der Bio.\n\n#inselpag #gajac #kroatien #ratewodasist #urlaub2027",
+ "status": "entwurf"
+}

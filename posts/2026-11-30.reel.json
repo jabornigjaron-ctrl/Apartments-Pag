@@ -1,0 +1,13 @@
+{
+ "template": "pov", "transition": "slide", "music": null,
+ "clips": [
+  {"src":"videos/strand-024.mp4","start":16,"dur":2.4},
+  {"src":"videos/strand-019.mp4","start":5,"dur":2.2},
+  {"src":"videos/strand-022.mp4","start":23,"dur":2.2},
+  {"src":"videos/strand-035.mp4","start":6,"dur":2.2},
+  {"src":"videos/strand-024.mp4","start":7,"dur":2.2},
+  {"src":"videos/apartments-007.mp4","start":4,"dur":3.0}
+ ],
+ "hook": {"kicker":"Rate mal 👀","text":"Mond? Mars?|Wo ist das?","sek":4.4},
+ "end": {"kicker":"Gajac · Insel Pag","text":"Es ist Kroatien!|Und hier wohnst du","cta":"Jetzt anfragen","sek":4.4}
+}
