@@ -57,6 +57,9 @@ Anfragen an graph.facebook.com an. Niemals einen Token ins Repo, in Logs oder in
      committen und auf `main` pushen (Medien müssen öffentlich auf GitHub liegen).
    - Dem Betreuer Vorschau schicken (SendUserFile: Reel bzw. Bilder, status proactive) + Caption als Text,
      und fragen: „Passt das? Antworte mit **ok** oder sag, was ich ändern soll.“
+   - **Jeden Morgen zusätzlich eine Push-Benachrichtigung** (Tool PushNotification, status proactive, < 200 Zeichen),
+     auch an Tagen ohne neuen Entwurf – Wunsch des Betreuers, damit er die Freigabe nicht vergisst.
+     Z. B. „Neues Reel für heute: ‚…‘ – bitte mit ok freigeben, Post um 18:00“ oder „Heute 17:45 Erinnerung: …“.
 2. **Änderungswünsche:** umsetzen, neu zeigen, erneut fragen.
 3. **Bei „ok“:** Status auf `freigegeben`, committen + pushen, `python3 tools/publish.py posts/… --dry-run`
    prüfen, dann mit `send_later` eine Nachricht für **18:00 Europe/Vienna** an diese Sitzung planen
