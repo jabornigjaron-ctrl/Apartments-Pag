@@ -66,9 +66,21 @@ Anfragen an graph.facebook.com an. Niemals einen Token ins Repo, in Logs oder in
    („Jetzt den freigegebenen Post veröffentlichen“). Ist es schon nach 18:00, sofort posten.
 4. **Um 18:00:** `python3 tools/publish.py posts/JJJJ-MM-TT.json`, Ergebnis committen + pushen,
    dem Betreuer den Link zum Post schicken.
-5. Ohne „ok“ wird **nie** gepostet. Kein Freigabe bis 23:00 → Tag auslassen, Entwurf bleibt liegen.
+5. ~~Ohne „ok“ wird nie gepostet.~~ → siehe „Freigabe-Modus“ unten.
 
-## Trend-Sound-Tage: Montag, Mittwoch, Freitag (Wunsch des Betreuers)
+## Freigabe-Modus: IMMER AUTOMATISCH (seit 9.12.2026, Anweisung des Betreuers „immer automatisch“)
+Der Betreuer hat ausdrücklich entschieden, dass **ohne vorherige Freigabe** gepostet wird. Ablauf jeden Morgen:
+- Neues Reel **mit eigener Musik** (an allen Tagen; Trend-Sound-Tage ruhen in diesem Modus) schneiden, Caption,
+  `posts/<heute>.json` direkt mit Status `freigegeben` und `"freigabe": "immer automatisch"`, committen + pushen,
+  `publish.py --dry-run`, dann **send_later für 18:00 Europe/Vienna** zum Posten planen.
+- Vorschau (SendUserFile, proactive) + Caption + Push-Benachrichtigung schicken: „Geht heute um 18:00 automatisch
+  online – Änderungen oder ‚stopp‘ bis dahin möglich.“
+- Schreibt der Betreuer „stopp“ / Änderungswünsche vor 18:00: nicht posten bzw. ändern. Schreibt er „Freigabe wieder
+  einschalten“ oder „Automatik pausieren“: Modus beenden (diesen Abschnitt anpassen).
+- Inhaltsregeln (nichts erfinden, Abwechslung, kein Zoom-Puls) gelten weiter unverändert.
+- Um 18:00 posten, Link schicken. Schlägt das Posten fehl (z. B. API gesperrt): nicht wiederholen, Betreuer informieren.
+
+## Trend-Sound-Tage: Montag, Mittwoch, Freitag (ruhen, solange „immer automatisch“ gilt)
 An diesen Tagen postet der **Betreuer selbst** in der Instagram-App mit einem Trend-Sound (die API kann keine
 Instagram-Musik hinzufügen; das Unternehmenskonto hat nur die kommerzielle Musikbibliothek).
 - Reel **ohne Musik** rendern (Remotion: `"music": null`; make_reel: ohne `--musik`), Schnitte trotzdem rhythmisch
