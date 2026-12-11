@@ -1,0 +1,27 @@
+{
+ "datum": "2026-12-11",
+ "typ": "reel",
+ "medien": [
+  "reels/2026-12-11.mp4"
+ ],
+ "design": {
+  "werkzeug": "remotion",
+  "template": "kinetic",
+  "transition": "slide",
+  "musik": "lofi-1",
+  "format": "Liste 3 Dinge"
+ },
+ "remotion_props": "posts/2026-12-11.reel.json",
+ "quellen": [
+  "videos/strand-001.mp4",
+  "videos/strand-018.mp4",
+  "videos/strand-040.mp4",
+  "videos/strand-007.mp4",
+  "videos/apartments-005.mp4",
+  "musik/lofi-1.m4a"
+ ],
+ "caption": "3 Dinge, die du auf Pag 2027 machen musst 👇\n\n1️⃣ Mit dem Rad an der Küste entlang, Mondlandschaft und Meer inklusive\n2️⃣ Im Beach Club auf dem Strandbett chillen\n3️⃣ Den Sonnenuntergang am Strand genießen\n\nUnd danach? Zurück ins Apartment in Gajac, nur ein paar Schritte vom Meer.\n\nSpeicher dir das für deine Urlaubsplanung 📌 Welcher Punkt kommt bei dir zuerst? 👇\nAnfragen per DM oder über den Link in der Bio.\n\n#inselpag #gajac #kroatien #urlaub2027 #reisetipps",
+ "status": "freigegeben",
+ "freigabe": "immer automatisch",
+ "geplant_fuer": "2026-12-11"
+}
