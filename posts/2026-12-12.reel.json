@@ -1,0 +1,12 @@
+{
+ "template": "elegant", "transition": "fade", "music": "musik/sommer-2.m4a", "location": "Gajac · Insel Pag",
+ "clips": [
+  {"src":"videos/strand-036.mp4","start":0.5,"dur":4.0},
+  {"src":"videos/apartments-006.mp4","start":0.5,"dur":3.2},
+  {"src":"videos/strand-029.mp4","start":1.5,"dur":3.2,"focus":0.35},
+  {"src":"videos/strand-027.mp4","start":3.5,"dur":3.2},
+  {"src":"videos/apartments-003.mp4","start":13,"dur":4.8}
+ ],
+ "hook": {"kicker":"Insel Pag · Kroatien","text":"Dein Zuhause|am Meer","sek":4.4},
+ "end": {"kicker":"traumurlaub-pag.com","text":"Sommer 2027|jetzt anfragen","cta":"Link in Bio","sek":4.2}
+}

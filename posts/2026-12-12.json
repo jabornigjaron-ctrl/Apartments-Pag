@@ -1,0 +1,27 @@
+{
+ "datum": "2026-12-12",
+ "typ": "reel",
+ "medien": [
+  "reels/2026-12-12.mp4"
+ ],
+ "design": {
+  "werkzeug": "remotion",
+  "template": "elegant",
+  "transition": "fade",
+  "musik": "sommer-2",
+  "format": "Zuhause am Meer"
+ },
+ "remotion_props": "posts/2026-12-12.reel.json",
+ "quellen": [
+  "videos/strand-036.mp4",
+  "videos/apartments-006.mp4",
+  "videos/strand-029.mp4",
+  "videos/strand-027.mp4",
+  "videos/apartments-003.mp4",
+  "musik/sommer-2.m4a"
+ ],
+ "caption": "Dein Zuhause am Meer 🌊🏡\n\nMorgens aus dem Apartment auf die Terrasse, ein paar Schritte zum Kiesstrand, Yoga mit Blick aufs Meer und dann ab ins türkise Wasser. So fühlt sich Gajac auf der Insel Pag an.\n\nWie startest du am liebsten in einen Urlaubstag? 👇\nSommer 2027 jetzt anfragen, per DM oder über den Link in der Bio.\n\n#inselpag #gajac #kroatien #ferienwohnung #urlaub2027",
+ "status": "freigegeben",
+ "freigabe": "immer automatisch",
+ "geplant_fuer": "2026-12-12"
+}
